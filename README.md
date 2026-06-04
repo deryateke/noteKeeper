@@ -21,7 +21,7 @@ A simple and elegant note-taking app built with HTML, CSS, and JavaScript.
 
 ## Preview
 
-<img src="noteKeeper.gif" />
+<img src="noteKeeper .gif" />
 
 
 
