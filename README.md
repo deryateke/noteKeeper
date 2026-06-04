@@ -19,6 +19,9 @@ A simple and elegant note-taking app built with HTML, CSS, and JavaScript.
 - [BoxIcons](https://boxicons.com/) for icons
 - Google Fonts (Poppins)
 
+## Preview
+
+
 
 
   
